@@ -5,11 +5,11 @@ pub mod instructions;
 pub mod state;
 pub mod utils;
 
-declare_id!("Caj6vkJqXNP5rKVkQin3QPecjvZSoyujNUd5HvGmxVGX");
+declare_id!("lottvkJqXNP5rKVkQin3QPecjvZSoyujNUd5HvGmxVGX");
 
 #[program]
-pub mod solotery {
-    use super::*;
+pub mod solana_lottery {
+    use super::*;   
 
     pub fn create_stake(ctx: Context<Create>) -> Result<()> {
         instructions::initialize::create_stake(ctx)

@@ -1,8 +1,8 @@
 <div align="center">
 
-![solotery](solotery.png)
+![Solana Lottery](solana-lottery.png)
 
-<h1>SOLotery</h1>
+<h1>Solana Lottery</h1>
 
 A decentralized and autonomous lottery
 

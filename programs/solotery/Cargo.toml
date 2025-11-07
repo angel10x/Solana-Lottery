@@ -1,5 +1,5 @@
 [package]
-name = "solotery"
+name = "solana-lottery"
 version = "1.0.1"
 description = "A simple lotery implemented in the solana blockchain"
 edition = "2021"
@@ -7,7 +7,7 @@ authors = ["Mateo Lafalce <mateolafalce@protonmail.com>"]
 
 [lib]
 crate-type = ["cdylib", "lib"]
-name = "solotery"
+name = "solana-lottery"
 
 [features]
 no-entrypoint = []

@@ -12,7 +12,7 @@ describe("Register a business", () => {
 
   it("Is initialized!", async () => {
     const solotery = PublicKey.findProgramAddressSync(
-      [Buffer.from("SOLotery", "utf8")],
+      [Buffer.from("SolanaLottery", "utf8")],
       programId
     )[0];
 
